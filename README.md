@@ -95,8 +95,8 @@
 <div align="center">
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=NX-lite&show_icons=true&theme=tokyonight&hide_border=true" height="175" alt="NX-lite GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NX-lite&layout=compact&theme=tokyonight&hide_border=true" height="175" alt="NX-lite Top Languages" />
+  <img src="./assets/stats.svg" height="175" alt="NX-lite GitHub Stats" />
+  <img src="./assets/top-langs.svg" height="175" alt="NX-lite Top Languages" />
 </p>
 
 <p>
@@ -104,7 +104,7 @@
 </p>
 
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NX-lite&theme=tokyo-night&hide_border=true" width="96%" alt="NX-lite Activity Graph" />
+  <img src="./assets/activity-graph.svg" width="96%" alt="NX-lite Activity Graph" />
 </p>
 
 </div>
