@@ -21,7 +21,7 @@
       <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/>
     </svg>
     <text x="25" y="0" class="stat-label">Total Commits (1Y):</text>
-    <text x="215" y="0" class="stat-value" text-anchor="end">31</text>
+    <text x="215" y="0" class="stat-value" text-anchor="end">32</text>
   </g>
   <g transform="translate(25, 112)">
     <svg x="0" y="-12" width="16" height="16" viewBox="0 0 16 16" fill="#38bdae">
