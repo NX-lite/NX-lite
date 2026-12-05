@@ -21,30 +21,30 @@
       <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/>
     </svg>
     <text x="25" y="0" class="stat-label">Total Commits (1Y):</text>
-    <text x="215" y="0" class="stat-value" text-anchor="end">32</text>
+    <text x="215" y="0" class="stat-value" text-anchor="end">33</text>
   </g>
   <g transform="translate(25, 112)">
     <svg x="0" y="-12" width="16" height="16" viewBox="0 0 16 16" fill="#38bdae">
       <path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354Z"/>
     </svg>
     <text x="25" y="0" class="stat-label">Total PRs:</text>
-    <text x="215" y="0" class="stat-value" text-anchor="end">15</text>
+    <text x="215" y="0" class="stat-value" text-anchor="end">16</text>
   </g>
   <g transform="translate(25, 137)">
     <svg x="0" y="-12" width="16" height="16" viewBox="0 0 16 16" fill="#38bdae">
       <path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/>
     </svg>
     <text x="25" y="0" class="stat-label">Total Issues:</text>
-    <text x="215" y="0" class="stat-value" text-anchor="end">3</text>
+    <text x="215" y="0" class="stat-value" text-anchor="end">4</text>
   </g>
   <g transform="translate(25, 162)">
     <svg x="0" y="-12" width="16" height="16" viewBox="0 0 16 16" fill="#38bdae">
       <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/>
     </svg>
     <text x="25" y="0" class="stat-label">Contributed to:</text>
-    <text x="215" y="0" class="stat-value" text-anchor="end">8</text>
+    <text x="215" y="0" class="stat-value" text-anchor="end">10</text>
   </g>
   <circle cx="375" cy="108" r="40" class="ring-bg"/>
-  <circle cx="375" cy="108" r="40" class="ring-fg" stroke-dasharray="251.33" stroke-dashoffset="35.19"/>
+  <circle cx="375" cy="108" r="40" class="ring-fg" stroke-dasharray="251.33" stroke-dashoffset="27.65"/>
   <text x="375" y="116" text-anchor="middle" class="grade-text">A+</text>
 </svg>
